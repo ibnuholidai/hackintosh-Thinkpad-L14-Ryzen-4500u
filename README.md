@@ -1,0 +1,1 @@
+# hackintosh-Thinkpad-L14-Ryzen-4500u
