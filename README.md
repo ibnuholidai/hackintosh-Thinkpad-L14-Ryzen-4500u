@@ -1,3 +1,4 @@
+![Image](https://github.com/user-attachments/assets/ef3746d6-1389-4e74-9106-504c24c80ef2)
 # OpenCore EFI — Lenovo ThinkPad L14 (AMD Ryzen 5 4500U) — macOS Ventura
 
 EFI ini adalah konfigurasi OpenCore yang sudah diuji untuk menjalankan macOS Ventura pada Lenovo ThinkPad L14 dengan prosesor AMD Ryzen 5 4500U dan RAM 16GB. Fokus repositori ini adalah stabilitas harian (daily driver) dengan dokumentasi yang jelas agar mudah dipakai dan dipelihara.
